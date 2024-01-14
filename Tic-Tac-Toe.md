@@ -4,9 +4,9 @@
 
 <div align="center">
   <h3>🔖 Tic Tac Toe</h3>
-  <h4>Simple TicTacToe Game with Discord Buttons</h4>
-  <h4><code>/tictaktoe @[user]</code></h4>
-  <h4><ins>Edited: Version 4.2.3</ins></h4>
+  <p>Simple TicTacToe Game with Discord Buttons</p>
+  <p><code>/tictaktoe @[user]</code></p>
+  <p><ins>Edited: Version 4.2.3</ins></p>
 </div>
 
 ---
@@ -52,7 +52,7 @@ Game.on('gameOver', result => {
 ```
 ---
 <div align="center">
-  <h3>/ Slash Commands</h3>
+  <h3>📝 / Slash Commands</h3>
 </div>
 
 ```js
@@ -63,16 +63,16 @@ opponent: interaction.options.getUser('user')
 
 ---
 <div align="center">
-  <h3>Updates</h3>
+  <h3>🆕 Updates</h3>
 </div>
 
-## **`v4.2.3`**
 ```diff
+*** v4.2.3
 + Added option to disable footer
 ```
 
-## **`v4.2.1-dev`**
 ```diff
+*** v4.2.1-dev
 + Added footer/timestamp options
 ```
 ---
