@@ -5,7 +5,7 @@
 <div align="center">
   <h3>🔖 Tic Tac Toe</h3>
   <p>Simple TicTacToe Game with Discord Buttons</p>
-  <p><code>/tictaktoe @[user]</code></p>
+  <p><code>/tictactoe @[user]</code></p>
   <p><ins>Edited: Version 4.2.3</ins></p>
 </div>
 
