@@ -49,7 +49,6 @@ Game.startGame();
 ```js
 message: interaction,
 isSlashGame: true,
-opponent: interaction.options.getUser('user')
 ```
 
 ---
