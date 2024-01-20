@@ -4,9 +4,9 @@
 
 <div align="center">
   <h3>🎱 Magic 8-Ball</h3>
-  <h4>Simple Q&A game</h4>
-  <h4><code>/8ball [question]</code></h4>
-  <h4><ins>Created: Version 4.2.5</ins></h4>
+  <p>Simple Q&A game</p>
+  <p><code>/8ball [question]</code></p>
+  <p><ins>Created: Version 4.2.5</ins></p>
 </div>
 
 ---
@@ -43,21 +43,22 @@ Game.startGame();
 ```
 ---
 <div align="center">
-  <h3>/ Slash Commands</h3>
+  <h3>📝 / Slash Commands</h3>
 </div>
 
 ```js
 message: interaction,
 isSlashGame: true,
+opponent: interaction.options.getUser('user')
 ```
 
 ---
 <div align="center">
-  <h3>Updates</h3>
+  <h3>🆕 Updates</h3>
 </div>
 
-## **`v4.2.5`**
 ```diff
+*** v4.2.5
 + Created game Magic 8-Ball
 ```
 ---
