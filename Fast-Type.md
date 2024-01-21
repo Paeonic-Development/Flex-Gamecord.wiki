@@ -20,7 +20,7 @@ const Game = new FastType({
   embed: {
     title: 'Fast Type',
     color: '#5865F2',
-    description: 'You have {time} seconds to type the sentence below.'
+    description: 'You have {time} seconds to type the sentence below.',
     footerEnabled: false,
     footer: {
       text: `PΛΞ0NIC Development`,
